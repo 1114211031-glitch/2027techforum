@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2027 未來科技論壇 | Future Tech Forum</title>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background-color: #0b0f19;
+        color: #f8f9fa;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+      .navbar-custom {
+        background: rgba(11, 15, 25, 0.85);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .hero-section {
+        min-height: 100vh;
+        background: radial-gradient(circle at 20% 30%, rgba(13, 110, 253, 0.25), transparent 40%),
+                    radial-gradient(circle at 80% 70%, rgba(111, 66, 193, 0.3), transparent 40%),
+                    linear-gradient(135deg, #0b0f19 0%, #161b2e 100%);
+        padding-top: 80px;
+      }
+      .gradient-text {
+        background: linear-gradient(90deg, #4facfe 0%, #a18cd1 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .tech-card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        transition: transform 0.3s ease, border-color 0.3s ease;
+      }
+      .tech-card:hover {
+        transform: translateY(-5px);
+        border-color: #4facfe;
+      }
+      .section-padding {
+        padding: 90px 0;
+      }
+      .speaker-avatar {
+        width: 110px;
+        height: 110px;
+        object-fit: cover;
+        border: 3px solid #4facfe;
+      }
+      .form-control-dark {
+        background-color: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        color: #fff;
+      }
+      .form-control-dark:focus {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: #4facfe;
+        color: #fff;
+        box-shadow: 0 0 0 0.25rem rgba(79, 172, 254, 0.25);
+      }
+      .form-control-dark::placeholder {
+        color: rgba(255, 255, 255, 0.4);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. 標題及導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#hero">
+          <i class="bi bi-cpu text-info me-2"></i>2027 <span class="gradient-text">未來科技論壇</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="切換導覽"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#agenda">論壇議程</a></li>
+            <li class="nav-item"><a class="nav-link" href="#speakers">重量講者</a></li>
+            <li class="nav-item"><a class="nav-link" href="#info">活動資訊</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">聯絡我們</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="btn btn-info rounded-pill px-4 fw-semibold" href="#contact">立即報名</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. 開頭區 (Hero Section 滿版主視覺) -->
+    <header id="hero" class="hero-section d-flex align-items-center text-center">
+      <div class="container">
+        <span class="badge rounded-pill bg-primary bg-opacity-25 text-info border border-info px-3 py-2 mb-4">
+          <i class="bi bi-calendar-event me-1"></i> 2027 年 1 月 15 日 ｜ 台北南港展覽館 2 館
+        </span>
+        <h1 class="display-2 fw-bold mb-4">
+          探索 AI 與量子紀元<br />
+          <span class="gradient-text">2027 未來科技論壇</span>
+        </h1>
+        <p class="lead text-secondary col-lg-8 mx-auto mb-5">
+          匯聚全球頂尖人工智慧專家、量子運算先驅與新創領袖，共同定義下一個十年的科技藍圖。一場結合前瞻思維與實戰應用的年度盛會。
+        </p>
+        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+          <a href="#contact" class="btn btn-info btn-lg rounded-pill px-5 fw-bold shadow">
+            立即報名 <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+          <a href="#agenda" class="btn btn-outline-light btn-lg rounded-pill px-5">
+            查看議程
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. Agenda (議程區) -->
+    <section id="agenda" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold display-6">論壇議程 <span class="gradient-text">Agenda</span></h2>
+          <p class="text-secondary">精選全天高含金量專題演講與圓桌對談</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-10">
+            <div class="tech-card p-4 p-md-5">
+              <div class="table-responsive">
+                <table class="table table-dark table-hover align-middle mb-0" style="background: transparent;">
+                  <thead>
+                    <tr class="text-info border-secondary">
+                      <th scope="col" style="width: 18%;">時間</th>
+                      <th scope="col" style="width: 52%;">主題與內容</th>
+                      <th scope="col" style="width: 30%;">講者 / 主持</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-semibold text-info">09:00 - 09:30</td>
+                      <td>報到與科技展區體驗</td>
+                      <td class="text-secondary">大會服務團隊</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-info">09:30 - 10:30</td>
+                      <td>
+                        <div class="fw-bold">開幕演講：生成式 AI 的下一站</div>
+                        <small class="text-secondary">從代理人系統到自主研發的產業革命</small>
+                      </td>
+                      <td>林志遠 博士<br /><small class="text-secondary">FutureAI 執行長</small></td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-info">10:45 - 11:45</td>
+                      <td>
+                        <div class="fw-bold">量子運算商業化元年</div>
+                        <small class="text-secondary">突破算力瓶頸與資安防禦新標準</small>
+                      </td>
+                      <td>Dr. Elena Vance<br /><small class="text-secondary">QuantumCore 首席科學家</small></td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-info">12:00 - 13:30</td>
+                      <td>午間交流與新創 Demo 秀</td>
+                      <td class="text-secondary">VIP 交誼廳</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-info">13:30 - 14:45</td>
+                      <td>
+                        <div class="fw-bold">綠色資料中心與永續能源</div>
+                        <small class="text-secondary">AI 算力爆發下的碳中和解方</small>
+                      </td>
+                      <td>陳美玲<br /><small class="text-secondary">EcoCloud 技術副總</small></td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-info">15:00 - 16:30</td>
+                      <td>
+                        <div class="fw-bold">高峰圓桌：2030 未來工作樣貌</div>
+                        <small class="text-secondary">人類與 AI 協作的關鍵能力與倫理</small>
+                      </td>
+                      <td>全體講者與談</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Speakers (講者區) -->
+    <section id="speakers" class="section-padding bg-black bg-opacity-25">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold display-6">重量級講者 <span class="gradient-text">Speakers</span></h2>
+          <p class="text-secondary">與全球科技領袖面對面交流</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="tech-card h-100 p-4 text-center">
+              <div class="rounded-circle bg-primary bg-opacity-25 d-inline-flex align-items-center justify-content-center speaker-avatar mb-3">
+                <i class="bi bi-person-fill display-4 text-info"></i>
+              </div>
+              <h5 class="fw-bold mb-1">林志遠 博士</h5>
+              <p class="text-info small mb-3">FutureAI 創辦人暨執行長</p>
+              <p class="text-secondary small mb-0">
+                前矽谷頂尖 AI 實驗室首席研究員，專注於多模態大型模型與自主代理人系統。
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="tech-card h-100 p-4 text-center">
+              <div class="rounded-circle bg-primary bg-opacity-25 d-inline-flex align-items-center justify-content-center speaker-avatar mb-3">
+                <i class="bi bi-person-fill display-4 text-info"></i>
+              </div>
+              <h5 class="fw-bold mb-1">Dr. Elena Vance</h5>
+              <p class="text-info small mb-3">QuantumCore 首席科學家</p>
+              <p class="text-secondary small mb-0">
+                國際量子運算權威，領導開發次世代低錯誤率量子位元處理器架構。
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="tech-card h-100 p-4 text-center">
+              <div class="rounded-circle bg-primary bg-opacity-25 d-inline-flex align-items-center justify-content-center speaker-avatar mb-3">
+                <i class="bi bi-person-fill display-4 text-info"></i>
+              </div>
+              <h5 class="fw-bold mb-1">陳美玲</h5>
+              <p class="text-info small mb-3">EcoCloud 技術副總裁</p>
+              <p class="text-secondary small mb-0">
+                致力於推動亞太區綠色雲端基礎設施，協助超過百家企業實現碳中和轉型。
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="tech-card h-100 p-4 text-center">
+              <div class="rounded-circle bg-primary bg-opacity-25 d-inline-flex align-items-center justify-content-center speaker-avatar mb-3">
+                <i class="bi bi-person-fill display-4 text-info"></i>
+              </div>
+              <h5 class="fw-bold mb-1">張家豪</h5>
+              <p class="text-info small mb-3">NeoRobotics 共同創辦人</p>
+              <p class="text-secondary small mb-0">
+                人形機器人與智慧製造專家，作品廣泛應用於全球高精密半導體產線。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 活動資訊區 (交通方式、地理位置、住宿優惠) -->
+    <section id="info" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold display-6">活動資訊 <span class="gradient-text">Information</span></h2>
+          <p class="text-secondary">完整交通指南與合作飯店優惠</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="tech-card h-100 p-4">
+              <div class="fs-2 text-info mb-3"><i class="bi bi-geo-alt-fill"></i></div>
+              <h4 class="fw-bold mb-3">地理位置</h4>
+              <p class="text-light fw-semibold mb-1">台北南港展覽館 2 館 7 樓星光會議中心</p>
+              <p class="text-secondary small mb-3">台北市南港區經貿二路 2 號</p>
+              <p class="text-secondary small mb-0">
+                配備千人國際級演講廳與高速 Wi-Fi 6E 網路環境，並設有交流茶點區。
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="tech-card h-100 p-4">
+              <div class="fs-2 text-info mb-3"><i class="bi bi-train-front-fill"></i></div>
+              <h4 class="fw-bold mb-3">交通方式</h4>
+              <ul class="list-unstyled text-secondary small mb-0 d-flex flex-column gap-2">
+                <li><strong class="text-light">捷運：</strong>板南線 / 文湖線至「南港展覽館站」1 號出口，步行 2 分鐘即達。</li>
+                <li><strong class="text-light">高鐵/台鐵：</strong>至「南港站」轉乘捷運板南線 1 站。</li>
+                <li><strong class="text-light">自行開車：</strong>國道 1 號汐止系統或國道 3 號南港交流道下，館內附設收費停車場。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="tech-card h-100 p-4">
+              <div class="fs-2 text-info mb-3"><i class="bi bi-building-fill-check"></i></div>
+              <h4 class="fw-bold mb-3">住宿優惠</h4>
+              <p class="text-secondary small mb-2">
+                憑「2027 未來科技論壇」報名確認信，入住以下合作飯店享 <strong class="text-info">專屬 85 折優惠</strong>：
+              </p>
+              <ul class="list-unstyled text-secondary small mb-0 d-flex flex-column gap-2">
+                <li>• <strong class="text-light">台北六福萬怡酒店</strong>（含翌日早餐與捷運接駁）</li>
+                <li>• <strong class="text-light">南港老爺行旅</strong>（步行 5 分鐘至會場）</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact (簡單的聯絡表單) -->
+    <section id="contact" class="section-padding bg-black bg-opacity-25">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="tech-card p-4 p-md-5">
+              <div class="text-center mb-4">
+                <h2 class="fw-bold">聯絡我們與報名諮詢</h2>
+                <p class="text-secondary mb-0">對議程、贊助或報名有任何問題嗎？歡迎留下訊息！</p>
+              </div>
+
+              <form id="contactForm">
+                <div class="mb-3">
+                  <label for="userName" class="form-label">姓名</label>
+                  <input type="text" class="form-control form-control-dark" id="userName" placeholder="請輸入您的姓名" required />
+                </div>
+                <div class="mb-3">
+                  <label for="userEmail" class="form-label">電子郵件</label>
+                  <input type="email" class="form-control form-control-dark" id="userEmail" placeholder="name@example.com" required />
+                </div>
+                <div class="mb-4">
+                  <label for="userMessage" class="form-label">訊息內容</label>
+                  <textarea class="form-control form-control-dark" id="userMessage" rows="4" placeholder="請輸入您想詢問的內容..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-info w-100 rounded-pill py-2 fw-bold">
+                  送出訊息 <i class="bi bi-send ms-1"></i>
+                </button>
+              </form>
+              <div id="formAlert" class="alert alert-success mt-3 d-none" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i>感謝您的留言！我們已收到您的訊息，將盡快與您聯繫。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 頁尾設計 (Footer) -->
+    <footer class="py-4 border-top border-secondary border-opacity-25">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div class="text-secondary small">
+          © 2027 未來科技論壇 Future Tech Forum. All rights reserved.
+        </div>
+        <div class="d-flex gap-3 fs-5">
+          <a href="#" class="text-secondary text-decoration-none"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-secondary text-decoration-none"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-secondary text-decoration-none"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="text-secondary text-decoration-none"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
